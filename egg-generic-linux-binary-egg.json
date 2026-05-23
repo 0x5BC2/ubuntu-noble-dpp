@@ -1,0 +1,43 @@
+{
+    "_comment": "DO NOT EDIT: FILE GENERATED AUTOMATICALLY BY PTERODACTYL PANEL - PTERODACTYL.IO",
+    "meta": {
+        "version": "PTDL_v2",
+        "update_url": null
+    },
+    "exported_at": "2026-05-23T21:28:33+00:00",
+    "name": "generic linux binary egg",
+    "author": "0x5bc2@0x5bc2.com",
+    "description": null,
+    "features": null,
+    "docker_images": {
+        "zeroxbc\/ubuntu-noble-image": "zeroxbc\/ubuntu-noble-image",
+        "zeroxbc\/ubuntu-noble-dpp": "zeroxbc\/ubuntu-noble-dpp"
+    },
+    "file_denylist": [],
+    "startup": "\/usr\/local\/bin\/start.sh",
+    "config": {
+        "files": "{}",
+        "startup": "{\r\n    \"done\": \"\"\r\n}",
+        "logs": "{\r\n    \"files\": [],\r\n    \"strip_ansi\": true,\r\n    \"custom\": false\r\n}",
+        "stop": "^C"
+    },
+    "scripts": {
+        "installation": {
+            "script": null,
+            "container": "ubuntu:noble",
+            "entrypoint": "bash"
+        }
+    },
+    "variables": [
+        {
+            "name": "binary file name",
+            "description": "",
+            "env_variable": "BINARY",
+            "default_value": "a.out",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "required|string|max:32",
+            "field_type": "text"
+        }
+    ]
+}
